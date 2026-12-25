@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FacialAnimation.EyeballColorDef>
+		<defName>RS_Eyes_Pink_EyeColor</defName>
+		<geneDef>RS_Eyes_Pink</geneDef>
+		<eyeballColor>RGB(0.6863,0.3804,0.6431)</eyeballColor>
+	</FacialAnimation.EyeballColorDef>
+
+	<!-- Vanilla Textures Expanded draws the whole eye on the lid layer. -->
+	<FacialAnimation.LidTypeDef Name="RS_PinkLidBase" Abstract="True">
+		<shader>Map/Transparent</shader>
+		<colorMode>whiteColor</colorMode>
+		<targetGeneDefs>
+			<li>RS_Eyes_Pink</li>
+		</targetGeneDefs>
+	</FacialAnimation.LidTypeDef>
+
+	<!-- Keep the original Normal defName for existing pawns. -->
+	<FacialAnimation.LidTypeDef ParentName="RS_PinkLidBase" MayRequire="vanillaexpanded.vtexe.facialanims">
+		<defName>RS_Lid_PinkEyes</defName>
+		<texPath>Things/Pawn/Humanlike/Lids/RS_PinkEyes</texPath>
+	</FacialAnimation.LidTypeDef>
+
+	<FacialAnimation.LidTypeDef ParentName="RS_PinkLidBase" MayRequire="vanillaexpanded.vtexe.facialanims">
+		<defName>RS_Lid_PinkEyes_Almond</defName>
+		<texPath>Things/Pawn/Humanlike/Lids/RS_PinkEyes_Almond</texPath>
+	</FacialAnimation.LidTypeDef>
+
+	<FacialAnimation.LidTypeDef ParentName="RS_PinkLidBase" MayRequire="vanillaexpanded.vtexe.facialanims">
+		<defName>RS_Lid_PinkEyes_Cheerful</defName>
+		<texPath>Things/Pawn/Humanlike/Lids/RS_PinkEyes_Cheerful</texPath>
+	</FacialAnimation.LidTypeDef>
+
+	<FacialAnimation.LidTypeDef ParentName="RS_PinkLidBase" MayRequire="vanillaexpanded.vtexe.facialanims">
+		<defName>RS_Lid_PinkEyes_Unimpressed</defName>
+		<texPath>Things/Pawn/Humanlike/Lids/RS_PinkEyes_Unimpressed</texPath>
+	</FacialAnimation.LidTypeDef>
+
+	<FacialAnimation.LidTypeDef ParentName="RS_PinkLidBase" MayRequire="vanillaexpanded.vtexe.facialanims">
+		<defName>RS_Lid_PinkEyes_Flirty</defName>
+		<texPath>Things/Pawn/Humanlike/Lids/RS_PinkEyes_Flirty</texPath>
+		<gender>Female</gender>
+	</FacialAnimation.LidTypeDef>
+
+	<FacialAnimation.LidTypeDef ParentName="RS_PinkLidBase" MayRequire="vanillaexpanded.vtexe.facialanims">
+		<defName>RS_Lid_PinkEyes_Stuffed</defName>
+		<texPath>Things/Pawn/Humanlike/Lids/RS_PinkEyes_Stuffed</texPath>
+	</FacialAnimation.LidTypeDef>
+
+	<FacialAnimation.LidTypeDef ParentName="RS_PinkLidBase" MayRequire="vanillaexpanded.vtexe.facialanims">
+		<defName>RS_Lid_PinkEyes_Hardened</defName>
+		<texPath>Things/Pawn/Humanlike/Lids/RS_PinkEyes_Hardened</texPath>
+		<gender>Male</gender>
+	</FacialAnimation.LidTypeDef>
+
+	<FacialAnimation.LidTypeDef ParentName="RS_PinkLidBase" MayRequire="vanillaexpanded.vtexe.facialanims">
+		<defName>RS_Lid_PinkEyes_Simple</defName>
+		<texPath>Things/Pawn/Humanlike/Lids/RS_PinkEyes_Simple</texPath>
+	</FacialAnimation.LidTypeDef>
+
+	<FacialAnimation.LidTypeDef ParentName="RS_PinkLidBase" MayRequire="vanillaexpanded.vtexe.facialanims">
+		<defName>RS_Lid_PinkEyes_Squinting</defName>
+		<texPath>Things/Pawn/Humanlike/Lids/RS_PinkEyes_Squinting</texPath>
+	</FacialAnimation.LidTypeDef>
+</Defs>

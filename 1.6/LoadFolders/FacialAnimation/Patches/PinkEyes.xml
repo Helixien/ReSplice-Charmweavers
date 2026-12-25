@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- Static gene eyes would remain visible during blinks. -->
+	<Operation Class="PatchOperationRemove">
+		<xpath>/Defs/GeneDef[defName="RS_Eyes_Pink"]/renderNodeProperties/li[@Class="PawnRenderNodeProperties_Eye"]</xpath>
+		<success>Always</success>
+	</Operation>
+
+	<!-- These add-ons provide their own visible eyeballs under the lids. -->
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Moving Vanilla Eyes for Facial Animation</li>
+			<li>DEV Moving Vanilla Eyes for Facial Animation</li>
+			<li>Vanilla Experimentals for Facial Animation</li>
+			<li>[BT] EyeGenes2 | Base - [NL] Facial Animation |</li>
+		</mods>
+		<match Class="PatchOperationRemove">
+			<xpath>/Defs/FacialAnimation.LidTypeDef[defName="RS_Lid_PinkEyes" or starts-with(defName,"RS_Lid_PinkEyes_")]</xpath>
+			<success>Always</success>
+		</match>
+	</Operation>
+</Patch>
